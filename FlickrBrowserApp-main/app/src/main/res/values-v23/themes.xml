@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.FlickrBrowser" parent="Base.Theme.FlickrBrowser">
+        <!-- Transparent system bars for edge-to-edge. -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:colorBackgroundFloating">@color/primary</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+    </style>
+</resources>
